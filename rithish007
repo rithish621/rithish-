@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rithish | Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff8800, #ffffff);
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: #ff8800;
+    color: white;
+    padding: 30px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Main Card */
+.container {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.container h2 {
+    margin-bottom: 15px;
+}
+
+.container p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Contact Section */
+.contact {
+    margin: 15px 0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #ff8800;
+    font-weight: bold;
+}
+
+/* Favorite Section */
+.favorite {
+    margin-top: 20px;
+    padding: 20px;
+    background: #fff3e6;
+    border-radius: 10px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Qualification Section */
+.qualification {
+    margin-top: 20px;
+    padding: 20px;
+    background: #e6f2ff;
+    border-radius: 10px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Button */
+button {
+    padding: 12px 30px;
+    font-size: 16px;
+    background: #ff8800;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e67300;
+    transform: scale(1.05);
+}
+
+/* Heart Animation */
+#heart {
+    font-size: 70px;
+    margin-top: 20px;
+    display: none;
+    animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}
+
+/* Footer */
+footer {
+    background: #ff8800;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    Welcome to Rithish's Website 🚀
+</header>
+
+<div class="container">
+    <h2>Hello, I'm Rithish 👋</h2>
+    <p>Welcome to my personal website. Connect with me below!</p>
+
+    <div class="contact">
+        📞 <a href="tel:709476779">Call Me</a>
+    </div>
+
+    <div class="contact">
+        📸 <a href="https://www.instagram.com/mr__rithish__0007" target="_blank">
+        Follow Me on Instagram
+        </a>
+    </div>
+
+    <div class="contact">
+        📍 99, Main Road,<br>
+        Veraiyur (Vill & Post),<br>
+        Thiruvannamalai (DT)
+    </div>
+
+    <!-- Favorite Section -->
+    <div class="favorite">
+        ❤️ My Favorites:<br>
+        🏏 I Love Playing Cricket<br>
+        🔥 Big Fan of M.S. Dhoni<br>
+        🎬 Fan of Thalapathi Vijay
+    </div>
+
+    <!-- Qualification Section -->
+    <div class="qualification">
+        🎓 My Qualification:<br>
+        🛠️ Diploma in Mechanical Engineering (Graduate)<br>
+        💻 B.Tech Information Technology (Student)
+    </div>
+
+    <button onclick="showHeart()">Click Me ❤️</button>
+    <div id="heart">❤️</div>
+</div>
+
+<footer>
+    © 2026 Rithish | Made with ❤️
+</footer>
+
+<script>
+function showHeart() {
+    document.getElementById("heart").style.display = "block";
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rithish | Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ff8800, #ffffff);
+    text-align: center;
+}
+
+/* Header */
+header {
+    background: #ff8800;
+    color: white;
+    padding: 30px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Main Card */
+.container {
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.container h2 {
+    margin-bottom: 15px;
+}
+
+.container p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Contact Section */
+.contact {
+    margin: 15px 0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #ff8800;
+    font-weight: bold;
+}
+
+/* Favorite Section */
+.favorite {
+    margin-top: 20px;
+    padding: 20px;
+    background: #fff3e6;
+    border-radius: 10px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Qualification Section */
+.qualification {
+    margin-top: 20px;
+    padding: 20px;
+    background: #e6f2ff;
+    border-radius: 10px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Button */
+button {
+    padding: 12px 30px;
+    font-size: 16px;
+    background: #ff8800;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e67300;
+    transform: scale(1.05);
+}
+
+/* Heart Animation */
+#heart {
+    font-size: 70px;
+    margin-top: 20px;
+    display: none;
+    animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}
+
+/* Footer */
+footer {
+    background: #ff8800;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    Welcome to Rithish's Website 🚀
+</header>
+
+<div class="container">
+    <h2>Hello, I'm Rithish 👋</h2>
+    <p>Welcome to my personal website. Connect with me below!</p>
+
+    <div class="contact">
+        📞 <a href="tel:709476779">Call Me</a>
+    </div>
+
+    <div class="contact">
+        📸 <a href="https://www.instagram.com/mr__rithish__0007" target="_blank">
+        Follow Me on Instagram
+        </a>
+    </div>
+
+    <div class="contact">
+        📍 99, Main Road,<br>
+        Veraiyur (Vill & Post),<br>
+        Thiruvannamalai (DT)
+    </div>
+
+    <!-- Favorite Section -->
+    <div class="favorite">
+        ❤️ My Favorites:<br>
+        🏏 I Love Playing Cricket<br>
+        🔥 Big Fan of M.S. Dhoni<br>
+        🎬 Fan of Thalapathi Vijay
+    </div>
+
+    <!-- Qualification Section -->
+    <div class="qualification">
+        🎓 My Qualification:<br>
+        🛠️ Diploma in Mechanical Engineering (Graduate)<br>
+        💻 B.Tech Information Technology (Student)
+    </div>
+
+    <button onclick="showHeart()">Click Me ❤️</button>
+    <div id="heart">❤️</div>
+</div>
+
+<footer>
+    © 2026 Rithish | Made with ❤️
+</footer>
+
+<script>
+function showHeart() {
+    document.getElementById("heart").style.display = "block";
+}
+</script>
+
+</body>
+</html>
